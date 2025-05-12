@@ -1,0 +1,5 @@
+demo:
+  outputs:
+    dev:
+      type: postgres
+  target: dev
