@@ -2,3 +2,8 @@
 target/
 dbt_packages/
 logs/
+.claude/
+.claude.json
+.claude.json.backup
+.gemini/
+.gemini2/
